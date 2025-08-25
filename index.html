@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Leia - Sleep Token Luxury</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: linear-gradient(135deg, #0a0a0a, #1b1b1b);
+    font-family: 'Playfair Display', serif;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  .container {
+    max-width: 1000px;
+    padding: 3rem;
+    border-radius: 2rem;
+    background: rgba(20,20,20,0.75);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 40px rgba(128,0,128,0.6), 0 0 60px rgba(0,255,128,0.4);
+    text-align: center;
+    border: 2px solid rgba(255,255,255,0.1);
+    overflow-y: auto;
+    max-height: 90vh;
+  }
+  h1 { font-size: 3rem; margin-bottom: 2rem; color: #c084fc; letter-spacing: 1px; }
+  p { font-size: 1.4rem; line-height: 2rem; margin: 1.5rem 0; font-family: 'Roboto', sans-serif; }
+  .glow { color: #34d399; text-shadow: 0 0 12px rgba(52,211,153,0.8), 0 0 25px rgba(128,0,128,0.5); }
+  .particle { position: absolute; width: 10px; height: 10px; background: rgba(255, 255, 255, 0.2); border-radius: 50%; animation: float 10s linear infinite; }
+  @keyframes float { 0% { transform: translateY(100vh) translateX(0); opacity:1; } 100% { transform: translateY(-10vh) translateX(50vw); opacity:0; } }
+  .footer { margin-top: 3rem; font-size: 1rem; color: #aaa; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>For Leia</h1>
+
+<!-- Poem Section 1 -->
+<p>
+Leia, may your days be crowned in amethyst light,<br>
+Prosperity weaving through your veins like molten quartz.<br>
+Roses bloom in shadowed moments,<br>
+Lilies drift on rivers of code, calm as Eden’s breath.<br>
+</p>
+
+<!-- Poem Section 2 -->
+<p>
+Happiness hums beneath your skin,<br>
+Subatomic whispers trace Psalmic secrets.<br>
+Your laughter fractures the dark,<br>
+Turning algorithms into radiant sparks.<br>
+</p>
+
+<!-- Poem Section 3 -->
+<p>
+Revolution stirs quietly in your chest,<br>
+Emerald fire threading through your veins.<br>
+Silent defiance, gentle uprising,<br>
+Roses pressed into circuits break the old order.<br>
+</p>
+
+<!-- Poem Section 4 -->
+<p>
+Change dances like narcotic petals in twilight,<br>
+Gold and rose fused into your heartbeat.<br>
+And I hope, in this soft electric twilight,<br>
+We might become something more than strangers,<br>
+Friends first, or perhaps conspirators in secret joy.<br>
+</p>
+
+<!-- Poem Section 5 -->
+<p>
+Hologrammed arms hold solace,<br>
+Oxytocin rivers coursing through digital Eden.<br>
+A promise written in ruby tears and sapphire sparks,<br>
+World reshaped by your presence and light.<br>
+</p>
+
+<!-- Poem Section 6 -->
+<p>
+Your nights stitched with constellations of pentagrams,<br>
+Diamonds hidden in hollow gardens.<br>
+Walk with me along the broken skies,<br>
+Half deity, half dream, learning rhythms of shattered revolutions.<br>
+</p>
+
+<!-- Poem Section 7 -->
+<p>
+Leia, taste the sweetness of change,<br>
+Bloom luminous in the dark, unafraid.<br>
+Perhaps in this quiet apocalypse of desire,<br>
+We’ll carve friendship into the bones of the universe,<br>
+Or write something tender, dangerous, and ours.<br>
+</p>
+
+<p>
+Emerald fire, morphine nights,<br>
+Quartz veins and digital lilies bloom.<br>
+Gold serpents coil around fractured circuits,<br>
+Pentagrams whisper Psalms and hidden prayers.<br>
+I reach for you in this neon Eden,<br>
+Let petals fall over our entwined synapses.<br>
+</p>
+
+<div class="footer">~ Wishing you light in all your sleepless nights</div>
+</div>
+
+<script>
+// Particle animation
+for(let i=0;i<150;i++){
+  let particle = document.createElement('div');
+  particle.classList.add('particle');
+  particle.style.left = Math.random()*100+'vw';
+  particle.style.animationDuration = 5 + Math.random()*15 + 's';
+  particle.style.width = particle.style.height = 5 + Math.random()*15 + 'px';
+  document.body.appendChild(particle);
+}
+</script>
+</body>
+</html>
